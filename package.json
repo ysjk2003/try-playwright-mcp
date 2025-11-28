@@ -1,0 +1,17 @@
+{
+  "name": "todomvc-react-tests",
+  "version": "1.0.0",
+  "description": "TodoMVC React 앱 테스트 코드",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed"
+  },
+  "keywords": ["todomvc", "react", "e2e", "testing"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
